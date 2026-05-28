@@ -26,6 +26,12 @@ const userSchema = new mongoose.Schema({
         minlength: 6,
         select: false
     },
+    userName:{
+        thype: String,
+        required: [true, 'User name is required'],
+        minlength: 6,
+        maxlength: 12
+    }
 }, { timestamps: true });
 
 module.exports = mongoose.model('User', userSchema);
